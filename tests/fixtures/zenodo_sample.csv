@@ -1,0 +1,11 @@
+2012-07-20,10:38:54.512364,OutsideDoor,ON,Leave_Home="begin"
+2012-07-20,10:38:59.541365,OutsideDoor,OFF,Leave_Home="end"
+2012-07-20,11:09:00.000000,OutsideDoor,ON,Enter_Home="begin"
+2012-07-20,11:09:05.000000,OutsideDoor,OFF,Enter_Home="end"
+2012-07-20,11:09:18.9523,Bathroom,ON,Toilet="begin"
+2012-07-20,11:09:20.156992,Bathroom,OFF
+2012-07-20,11:10:01.751574,Bathroom,ON,Toilet
+2012-07-20,11:12:00.000000,Bathroom,OFF,Toilet="end"
+2012-07-20,12:00:43.445554,Bathroom,ON,Personal_Hygiene
+2012-07-20,22:30:00.000000,Bedroom,ON,Sleep="begin"
+2012-07-21,06:45:00.000000,Bedroom,OFF,Sleep="end"
